@@ -1,4 +1,4 @@
-## Todo List
+### Todo List
 * use strict for js files
 * responsive img logic example
 * css responsive breakpoint (vars, example)
