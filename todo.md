@@ -1,6 +1,0 @@
-* use strict for js files
-* responsive img logic example
-* css responsive breakpoint (vars, example)
-* cache breaker
-* r.js integration (path problem with handlebars)
-* sass cal mixin + example
