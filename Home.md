@@ -5,3 +5,4 @@
 * cache breaker
 * r.js integration (path problem with handlebars)
 * sass cal mixin + example
+* grunt build (task without watcher)
