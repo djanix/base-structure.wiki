@@ -4,5 +4,5 @@
 * css responsive breakpoint (vars, example)
 * cache breaker
 * r.js integration (path problem with handlebars)
-* sass cal mixin + example
+* sass calc mixin + example
 * grunt build (task without watcher)
