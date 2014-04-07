@@ -1,5 +1,5 @@
 ### Todo List
-* better doc
+* better doc (handlebars doc, cache break doc, responsive doc)
 * responsive img logic example
 * css responsive breakpoint (vars, example)
 * cache breaker
