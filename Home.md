@@ -5,4 +5,5 @@
 * replace tabs for 4 spaces (css / js / html)
 * replace mootools classes for ring.js (bug with .net)
 * remove the need for main.scss with all import (automate file concatenation with var.scss first)
+* matchmedia for media query in the js files
 * auto sprite sheet generation with grunt
