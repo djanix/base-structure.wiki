@@ -7,3 +7,4 @@
 * remove the need for main.scss with all import (automate file concatenation with var.scss first)
 * matchmedia for media query in the js files
 * auto sprite sheet generation with grunt
+* change vendor folder for libs
