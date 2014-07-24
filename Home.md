@@ -1,4 +1,5 @@
 ### Todo List
+* add css lint
 * better doc (handlebars doc, cache break doc, responsive doc)
 * implement picturefill + responsive img logic example
 * r.js integration (path problem with handlebars) or use webpack
