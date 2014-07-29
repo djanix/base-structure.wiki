@@ -1,4 +1,5 @@
 ### Todo List
+* implement grunt-bower-task
 * add css lint
 * better doc (handlebars doc, cache break doc, responsive doc)
 * implement picturefill + responsive img logic example
